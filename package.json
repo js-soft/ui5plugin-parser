@@ -59,7 +59,7 @@
 		"acorn-loose": "8.4.0",
 		"axios": "^1.15.0",
 		"comment-parser": "1.4.6",
-		"fast-xml-parser": "5.2.5",
+		"fast-xml-parser": "5.5.7",
 		"glob": "^13.0.6",
 		"hjson": "3.2.2",
 		"line-column": "1.0.2",
